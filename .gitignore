@@ -153,5 +153,6 @@ instructor/
 *_pdf
 
 # Reto final: partida y informes de cada aprendiz
-bootcamp/reto-final/partida/
+# La partida de Cooperativa de Ahorro y Credito se versiona; solo se ignora el estado interno del juego
+bootcamp/reto-final/partida/.reto/
 bootcamp/reto-final/informe-*.md
